@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS PortfolioH Tutorial
+  structure:
+    - type: space
+      key: space-portfolioh-tutorial
+      title: XOOPS PortfolioH Tutorial
+      path: portfolioh-tutorial
+      default: true
+      content:
+        directory: ./
